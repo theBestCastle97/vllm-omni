@@ -1,0 +1,470 @@
+{"type": "session.created", "mono_ts": 2598481.873666578, "wall_ts": 1798000611.4879165}
+{"type": "session.updated", "mono_ts": 2598481.874038298, "wall_ts": 1798000611.488288}
+{"type": "response.listen", "mono_ts": 2598481.938462401, "wall_ts": 1798000611.5527122}
+{"type": "response.listen", "mono_ts": 2598482.003545057, "wall_ts": 1798000611.6177948}
+{"type": "response.created", "mono_ts": 2598482.02995722, "wall_ts": 1798000611.6442068}
+{"type": "conversation.item.added", "mono_ts": 2598482.030170848, "wall_ts": 1798000611.6444204}
+{"type": "conversation.item.created", "mono_ts": 2598482.030174377, "wall_ts": 1798000611.644424}
+{"type": "response.output_item.added", "mono_ts": 2598482.030326962, "wall_ts": 1798000611.6445765}
+{"type": "response.content_part.added", "mono_ts": 2598482.03033025, "wall_ts": 1798000611.64458}
+{"type": "response.speak", "mono_ts": 2598482.030333301, "wall_ts": 1798000611.644583}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.030529271, "wall_ts": 1798000611.644779, "chunk_idx": 0, "bytes": 3528, "rms": 2.285066875629127e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.030739989, "wall_ts": 1798000611.6449897, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.10432213, "wall_ts": 1798000611.7185721, "chunk_idx": 1, "bytes": 3528, "rms": 2.6238534701406024e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.104526895, "wall_ts": 1798000611.7187765, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.183739387, "wall_ts": 1798000611.7979891, "chunk_idx": 2, "bytes": 3528, "rms": 2.5117980840150267e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.183912141, "wall_ts": 1798000611.7981617, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.26411038, "wall_ts": 1798000611.87836, "chunk_idx": 3, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.264305564, "wall_ts": 1798000611.878555, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.342065526, "wall_ts": 1798000611.9563153, "chunk_idx": 4, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.342262245, "wall_ts": 1798000611.9565117, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.423882041, "wall_ts": 1798000612.038132, "chunk_idx": 5, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.424064439, "wall_ts": 1798000612.0383139, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.502991498, "wall_ts": 1798000612.1172411, "chunk_idx": 6, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.503183197, "wall_ts": 1798000612.1174328, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.582108819, "wall_ts": 1798000612.1963584, "chunk_idx": 7, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.582301527, "wall_ts": 1798000612.196551, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.6623446, "wall_ts": 1798000612.2765942, "chunk_idx": 8, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.66252808, "wall_ts": 1798000612.2767777, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.743327549, "wall_ts": 1798000612.3575773, "chunk_idx": 9, "bytes": 3528, "rms": 2.5170473236357793e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.743685652, "wall_ts": 1798000612.3579354, "delta": ""}
+{"type": "response.output_audio.done", "mono_ts": 2598482.743690956, "wall_ts": 1798000612.3579404}
+{"type": "response.content_part.done", "mono_ts": 2598482.743693441, "wall_ts": 1798000612.357943}
+{"type": "response.output_item.done", "mono_ts": 2598482.743847414, "wall_ts": 1798000612.358097}
+{"type": "conversation.item.done", "mono_ts": 2598482.743850806, "wall_ts": 1798000612.3581004}
+{"type": "response.done", "mono_ts": 2598482.74397461, "wall_ts": 1798000612.3582242}
+{"type": "rate_limits.updated", "mono_ts": 2598482.743979738, "wall_ts": 1798000612.3582292}
+{"type": "response.listen", "mono_ts": 2598482.796057257, "wall_ts": 1798000612.410307}
+{"type": "response.created", "mono_ts": 2598482.821869542, "wall_ts": 1798000612.4361193}
+{"type": "conversation.item.added", "mono_ts": 2598482.822049394, "wall_ts": 1798000612.436299}
+{"type": "conversation.item.created", "mono_ts": 2598482.822052569, "wall_ts": 1798000612.4363024}
+{"type": "response.output_item.added", "mono_ts": 2598482.82219497, "wall_ts": 1798000612.4364448}
+{"type": "response.content_part.added", "mono_ts": 2598482.82219967, "wall_ts": 1798000612.4364493}
+{"type": "response.speak", "mono_ts": 2598482.822202544, "wall_ts": 1798000612.4364522}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.822383412, "wall_ts": 1798000612.436633, "chunk_idx": 10, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.822540666, "wall_ts": 1798000612.4367902, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.902944062, "wall_ts": 1798000612.5171938, "chunk_idx": 11, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.903131332, "wall_ts": 1798000612.517381, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598482.981972355, "wall_ts": 1798000612.596222, "chunk_idx": 12, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598482.982157405, "wall_ts": 1798000612.596407, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.060996738, "wall_ts": 1798000612.6752462, "chunk_idx": 13, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.061176152, "wall_ts": 1798000612.6754258, "delta": ""}
+{"type": "input_audio_buffer.speech_started", "mono_ts": 2598483.077354737, "wall_ts": 1798000612.6916044}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.144567493, "wall_ts": 1798000612.7588172, "chunk_idx": 14, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.144768589, "wall_ts": 1798000612.7590182, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.22248908, "wall_ts": 1798000612.8367388, "chunk_idx": 15, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.222692856, "wall_ts": 1798000612.8369427, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.301514364, "wall_ts": 1798000612.9157639, "chunk_idx": 16, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.301748177, "wall_ts": 1798000612.915998, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.381560715, "wall_ts": 1798000612.9958103, "chunk_idx": 17, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.381749392, "wall_ts": 1798000612.9959989, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.461897838, "wall_ts": 1798000613.0761476, "chunk_idx": 18, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.462083424, "wall_ts": 1798000613.076333, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.542093914, "wall_ts": 1798000613.1563435, "chunk_idx": 19, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.542269738, "wall_ts": 1798000613.1565194, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.623618693, "wall_ts": 1798000613.2378683, "chunk_idx": 20, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.623792998, "wall_ts": 1798000613.2380426, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.70145152, "wall_ts": 1798000613.3157012, "chunk_idx": 21, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.701644729, "wall_ts": 1798000613.3158944, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.7826751, "wall_ts": 1798000613.3969247, "chunk_idx": 22, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.78284881, "wall_ts": 1798000613.3970985, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.861799327, "wall_ts": 1798000613.476049, "chunk_idx": 23, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.861963471, "wall_ts": 1798000613.476213, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598483.940944604, "wall_ts": 1798000613.5551944, "chunk_idx": 24, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598483.941131933, "wall_ts": 1798000613.5553815, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.022294269, "wall_ts": 1798000613.636544, "chunk_idx": 25, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.022467519, "wall_ts": 1798000613.636717, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.077089997, "wall_ts": 1798000613.6913397, "delta": "Hello"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.10243003, "wall_ts": 1798000613.7166796, "chunk_idx": 26, "bytes": 3528, "rms": 2.5107468900387175e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.102601031, "wall_ts": 1798000613.7168508, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.157169978, "wall_ts": 1798000613.7714198, "delta": "!"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.18324569, "wall_ts": 1798000613.7974954, "chunk_idx": 27, "bytes": 3528, "rms": 2.5180959710269235e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.183427136, "wall_ts": 1798000613.7976768, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.236682786, "wall_ts": 1798000613.8509326, "delta": " How"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.260992635, "wall_ts": 1798000613.8752422, "chunk_idx": 28, "bytes": 3528, "rms": 2.5975636162911542e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.261160706, "wall_ts": 1798000613.8754103, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.316862573, "wall_ts": 1798000613.9311123, "delta": " can"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.342311938, "wall_ts": 1798000613.9565616, "chunk_idx": 29, "bytes": 3528, "rms": 2.536895772209391e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.342467686, "wall_ts": 1798000613.9567173, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.397994807, "wall_ts": 1798000614.0122445, "delta": " I"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.422849906, "wall_ts": 1798000614.0370996, "chunk_idx": 30, "bytes": 3528, "rms": 2.522285831219051e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.423024829, "wall_ts": 1798000614.0372746, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.47646905, "wall_ts": 1798000614.0907187, "delta": " help"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.501801509, "wall_ts": 1798000614.1160512, "chunk_idx": 31, "bytes": 3528, "rms": 2.6458945285412483e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.501970294, "wall_ts": 1798000614.11622, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.556210462, "wall_ts": 1798000614.1704602, "delta": " you"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.582001648, "wall_ts": 1798000614.1962514, "chunk_idx": 32, "bytes": 3528, "rms": 2.5710050977068022e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.582169248, "wall_ts": 1798000614.1964188, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.637164629, "wall_ts": 1798000614.2514143, "delta": " today"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.662236839, "wall_ts": 1798000614.2764864, "chunk_idx": 33, "bytes": 3528, "rms": 2.5400155209354125e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.662398458, "wall_ts": 1798000614.2766483, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.717065758, "wall_ts": 1798000614.3313155, "delta": "?"}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.741406296, "wall_ts": 1798000614.355656, "chunk_idx": 34, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.74157317, "wall_ts": 1798000614.3558228, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.822609929, "wall_ts": 1798000614.4368596, "chunk_idx": 35, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.822783565, "wall_ts": 1798000614.4370332, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.901638794, "wall_ts": 1798000614.5158885, "chunk_idx": 36, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.901801202, "wall_ts": 1798000614.516051, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598484.981704591, "wall_ts": 1798000614.5959542, "chunk_idx": 37, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598484.981883153, "wall_ts": 1798000614.5961328, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.060551462, "wall_ts": 1798000614.674801, "chunk_idx": 38, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.060755786, "wall_ts": 1798000614.6750054, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.143221285, "wall_ts": 1798000614.757471, "chunk_idx": 39, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.143406805, "wall_ts": 1798000614.7576566, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.222983051, "wall_ts": 1798000614.8372328, "chunk_idx": 40, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.223149292, "wall_ts": 1798000614.837399, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.301032135, "wall_ts": 1798000614.915282, "chunk_idx": 41, "bytes": 3528, "rms": 2.5044304493349046e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.301192475, "wall_ts": 1798000614.9154422, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.382404158, "wall_ts": 1798000614.9966538, "chunk_idx": 42, "bytes": 3528, "rms": 2.5044304493349046e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.382601013, "wall_ts": 1798000614.9968507, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.463006163, "wall_ts": 1798000615.077256, "chunk_idx": 43, "bytes": 3528, "rms": 2.5180959710269235e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.463204154, "wall_ts": 1798000615.0774539, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.541885597, "wall_ts": 1798000615.1561353, "chunk_idx": 44, "bytes": 3528, "rms": 2.5033761630766094e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.542080608, "wall_ts": 1798000615.1563303, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.620948031, "wall_ts": 1798000615.2351978, "chunk_idx": 45, "bytes": 3528, "rms": 2.5117980840150267e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.621130485, "wall_ts": 1798000615.2353802, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.701220424, "wall_ts": 1798000615.31547, "chunk_idx": 46, "bytes": 3528, "rms": 2.501266499166377e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.701399748, "wall_ts": 1798000615.3156493, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.783733964, "wall_ts": 1798000615.3979838, "chunk_idx": 47, "bytes": 3528, "rms": 2.505484371795319e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.783901277, "wall_ts": 1798000615.398151, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.861516158, "wall_ts": 1798000615.4757657, "chunk_idx": 48, "bytes": 3528, "rms": 2.501266499166377e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.861703493, "wall_ts": 1798000615.475953, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598485.942778588, "wall_ts": 1798000615.5570283, "chunk_idx": 49, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598485.942954073, "wall_ts": 1798000615.5572038, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.021758767, "wall_ts": 1798000615.6360085, "chunk_idx": 50, "bytes": 3528, "rms": 2.512848914193455e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.021937301, "wall_ts": 1798000615.6361868, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.101764518, "wall_ts": 1798000615.7160141, "chunk_idx": 51, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.101958322, "wall_ts": 1798000615.716208, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.181970927, "wall_ts": 1798000615.7962208, "chunk_idx": 52, "bytes": 3528, "rms": 2.5117980840150267e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.182145377, "wall_ts": 1798000615.796395, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.260986813, "wall_ts": 1798000615.8752363, "chunk_idx": 53, "bytes": 3528, "rms": 2.513899016776122e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.261176577, "wall_ts": 1798000615.8754263, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.342362482, "wall_ts": 1798000615.956612, "chunk_idx": 54, "bytes": 3528, "rms": 2.512848914193455e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.342550049, "wall_ts": 1798000615.9567997, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.421725658, "wall_ts": 1798000616.0359755, "chunk_idx": 55, "bytes": 3528, "rms": 2.5107468900387175e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.421923924, "wall_ts": 1798000616.0361736, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.502104243, "wall_ts": 1798000616.116354, "chunk_idx": 56, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.502287939, "wall_ts": 1798000616.1165376, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.582335839, "wall_ts": 1798000616.1965854, "chunk_idx": 57, "bytes": 3528, "rms": 2.5107468900387175e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.582535813, "wall_ts": 1798000616.1967854, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.662593722, "wall_ts": 1798000616.2768435, "chunk_idx": 58, "bytes": 3528, "rms": 2.512848914193455e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.662780643, "wall_ts": 1798000616.2770305, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.742741092, "wall_ts": 1798000616.3569908, "chunk_idx": 59, "bytes": 3528, "rms": 2.512848914193455e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.742933337, "wall_ts": 1798000616.357183, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.821895101, "wall_ts": 1798000616.4361448, "chunk_idx": 60, "bytes": 3528, "rms": 2.512848914193455e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.82209049, "wall_ts": 1798000616.4363403, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.902331208, "wall_ts": 1798000616.5165808, "chunk_idx": 61, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.902521409, "wall_ts": 1798000616.516771, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598486.981327945, "wall_ts": 1798000616.5955777, "chunk_idx": 62, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598486.981503839, "wall_ts": 1798000616.5957534, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.062782512, "wall_ts": 1798000616.6770322, "chunk_idx": 63, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.062957666, "wall_ts": 1798000616.6772072, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.140479328, "wall_ts": 1798000616.754729, "chunk_idx": 64, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.14066837, "wall_ts": 1798000616.754918, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.223090029, "wall_ts": 1798000616.8373396, "chunk_idx": 65, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.223282439, "wall_ts": 1798000616.837532, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.300861204, "wall_ts": 1798000616.9151108, "chunk_idx": 66, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.301052531, "wall_ts": 1798000616.915302, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.383330203, "wall_ts": 1798000616.99758, "chunk_idx": 67, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.383491561, "wall_ts": 1798000616.9977412, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.463524695, "wall_ts": 1798000617.0777743, "chunk_idx": 68, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.46373138, "wall_ts": 1798000617.077981, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.541292646, "wall_ts": 1798000617.1555424, "chunk_idx": 69, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.541489408, "wall_ts": 1798000617.155739, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.6267674, "wall_ts": 1798000617.241017, "chunk_idx": 70, "bytes": 3528, "rms": 2.5884011847665533e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.627149087, "wall_ts": 1798000617.2413988, "delta": ""}
+{"type": "response.output_audio.done", "mono_ts": 2598487.627154464, "wall_ts": 1798000617.241404}
+{"type": "response.output_audio_transcript.done", "mono_ts": 2598487.627157225, "wall_ts": 1798000617.2414067}
+{"type": "response.content_part.done", "mono_ts": 2598487.627159277, "wall_ts": 1798000617.2414088}
+{"type": "response.output_item.done", "mono_ts": 2598487.627292565, "wall_ts": 1798000617.241542}
+{"type": "conversation.item.done", "mono_ts": 2598487.627401411, "wall_ts": 1798000617.241651}
+{"type": "response.done", "mono_ts": 2598487.627576096, "wall_ts": 1798000617.2418258}
+{"type": "rate_limits.updated", "mono_ts": 2598487.627665421, "wall_ts": 1798000617.2419152}
+{"type": "response.listen", "mono_ts": 2598487.677055203, "wall_ts": 1798000617.291305}
+{"type": "response.created", "mono_ts": 2598487.702190282, "wall_ts": 1798000617.3164399}
+{"type": "conversation.item.added", "mono_ts": 2598487.702337033, "wall_ts": 1798000617.3165867}
+{"type": "conversation.item.created", "mono_ts": 2598487.702340293, "wall_ts": 1798000617.3165898}
+{"type": "response.output_item.added", "mono_ts": 2598487.702498654, "wall_ts": 1798000617.3167484}
+{"type": "response.content_part.added", "mono_ts": 2598487.702502135, "wall_ts": 1798000617.3167517}
+{"type": "response.speak", "mono_ts": 2598487.702561688, "wall_ts": 1798000617.3168113}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.702834991, "wall_ts": 1798000617.3170848, "chunk_idx": 71, "bytes": 3528, "rms": 0.0007282315054908395}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.702994023, "wall_ts": 1798000617.3172436, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.782273893, "wall_ts": 1798000617.3965235, "chunk_idx": 72, "bytes": 3528, "rms": 2.003122790483758e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.782458087, "wall_ts": 1798000617.3967078, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.862570116, "wall_ts": 1798000617.4768198, "chunk_idx": 73, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.862763644, "wall_ts": 1798000617.4770133, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598487.940613172, "wall_ts": 1798000617.5548627, "chunk_idx": 74, "bytes": 3528, "rms": 2.47900425165426e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598487.940803713, "wall_ts": 1798000617.5550532, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.023145359, "wall_ts": 1798000617.637395, "chunk_idx": 75, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.023339069, "wall_ts": 1798000617.6375887, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.101322904, "wall_ts": 1798000617.7155726, "chunk_idx": 76, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.101501986, "wall_ts": 1798000617.7157516, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.182318557, "wall_ts": 1798000617.7965684, "chunk_idx": 77, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.182492155, "wall_ts": 1798000617.796742, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.26389999, "wall_ts": 1798000617.87815, "chunk_idx": 78, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.264100875, "wall_ts": 1798000617.8783505, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.341810036, "wall_ts": 1798000617.9560597, "chunk_idx": 79, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.34198198, "wall_ts": 1798000617.9562316, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.423403006, "wall_ts": 1798000618.0376527, "chunk_idx": 80, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.423598771, "wall_ts": 1798000618.0378482, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.503724043, "wall_ts": 1798000618.1179738, "chunk_idx": 81, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.503910701, "wall_ts": 1798000618.1181605, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.581694321, "wall_ts": 1798000618.1959438, "chunk_idx": 82, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.581851375, "wall_ts": 1798000618.1961012, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.661988101, "wall_ts": 1798000618.2762377, "chunk_idx": 83, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.662181231, "wall_ts": 1798000618.2764308, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.742232975, "wall_ts": 1798000618.3564825, "chunk_idx": 84, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.742414242, "wall_ts": 1798000618.3566637, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.82246634, "wall_ts": 1798000618.436716, "chunk_idx": 85, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.822656971, "wall_ts": 1798000618.4369068, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.901593968, "wall_ts": 1798000618.5158436, "chunk_idx": 86, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.901787232, "wall_ts": 1798000618.5160367, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598488.981950294, "wall_ts": 1798000618.5962, "chunk_idx": 87, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598488.982132798, "wall_ts": 1798000618.5963824, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.061047059, "wall_ts": 1798000618.6752968, "chunk_idx": 88, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.061246668, "wall_ts": 1798000618.675496, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.144918454, "wall_ts": 1798000618.7591681, "chunk_idx": 89, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.145103727, "wall_ts": 1798000618.7593534, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.222696955, "wall_ts": 1798000618.8369467, "chunk_idx": 90, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.2228587, "wall_ts": 1798000618.8371081, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.301857342, "wall_ts": 1798000618.916107, "chunk_idx": 91, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.302022265, "wall_ts": 1798000618.916272, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.382002237, "wall_ts": 1798000618.9962518, "chunk_idx": 92, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.382183991, "wall_ts": 1798000618.9964337, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.462342053, "wall_ts": 1798000619.0765917, "chunk_idx": 93, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.462516223, "wall_ts": 1798000619.076766, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.543686813, "wall_ts": 1798000619.1579363, "chunk_idx": 94, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.543879432, "wall_ts": 1798000619.1581292, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.622714027, "wall_ts": 1798000619.2369635, "chunk_idx": 95, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.622893601, "wall_ts": 1798000619.2371433, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.700531063, "wall_ts": 1798000619.3147807, "chunk_idx": 96, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.700710731, "wall_ts": 1798000619.3149605, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.781672395, "wall_ts": 1798000619.395922, "chunk_idx": 97, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.781842017, "wall_ts": 1798000619.3960917, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.861968904, "wall_ts": 1798000619.4762187, "chunk_idx": 98, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.862130395, "wall_ts": 1798000619.47638, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598489.941237491, "wall_ts": 1798000619.5554872, "chunk_idx": 99, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598489.941413816, "wall_ts": 1798000619.5556633, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.022515516, "wall_ts": 1798000619.6367652, "chunk_idx": 100, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.022687655, "wall_ts": 1798000619.6369371, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.102690748, "wall_ts": 1798000619.7169404, "chunk_idx": 101, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.102853686, "wall_ts": 1798000619.7171032, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.18055016, "wall_ts": 1798000619.7947998, "chunk_idx": 102, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.18073262, "wall_ts": 1798000619.7949822, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.261936813, "wall_ts": 1798000619.8761864, "chunk_idx": 103, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.262110704, "wall_ts": 1798000619.8763604, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.342082056, "wall_ts": 1798000619.9563317, "chunk_idx": 104, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.342241126, "wall_ts": 1798000619.9564908, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.396854108, "wall_ts": 1798000620.0111036, "delta": "Yes"}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.422494044, "wall_ts": 1798000620.0367436, "chunk_idx": 105, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.422676183, "wall_ts": 1798000620.036926, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.477974819, "wall_ts": 1798000620.0922246, "delta": ","}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.504112942, "wall_ts": 1798000620.1183627, "chunk_idx": 106, "bytes": 3528, "rms": 2.522285831219051e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.504277872, "wall_ts": 1798000620.1185274, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.557295501, "wall_ts": 1798000620.171545, "delta": " I"}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.583340727, "wall_ts": 1798000620.1975904, "chunk_idx": 107, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.583512305, "wall_ts": 1798000620.197762, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.637957371, "wall_ts": 1798000620.252207, "delta": " can"}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.662575998, "wall_ts": 1798000620.2768257, "chunk_idx": 108, "bytes": 3528, "rms": 2.512848914193455e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.662759041, "wall_ts": 1798000620.2770085, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.716715115, "wall_ts": 1798000620.3309648, "delta": " share"}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.74308005, "wall_ts": 1798000620.3573296, "chunk_idx": 109, "bytes": 3528, "rms": 4.638361497200094e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.743240857, "wall_ts": 1798000620.3574905, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.796997676, "wall_ts": 1798000620.4112473, "delta": " a"}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.822229535, "wall_ts": 1798000620.4364793, "chunk_idx": 110, "bytes": 3528, "rms": 0.005054611247032881}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.822361627, "wall_ts": 1798000620.4366114, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.876943472, "wall_ts": 1798000620.491193, "delta": " simple"}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.901399624, "wall_ts": 1798000620.5156493, "chunk_idx": 111, "bytes": 3528, "rms": 0.009924025274813175}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.901555404, "wall_ts": 1798000620.515805, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.959298523, "wall_ts": 1798000620.5735483, "delta": " chocolate"}
+{"type": "response.output_audio.delta", "mono_ts": 2598490.983818808, "wall_ts": 1798000620.5980685, "chunk_idx": 112, "bytes": 3528, "rms": 0.018916422501206398}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598490.983976681, "wall_ts": 1798000620.5982265, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.037130267, "wall_ts": 1798000620.65138, "delta": " chip"}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.061744064, "wall_ts": 1798000620.6759937, "chunk_idx": 113, "bytes": 3528, "rms": 0.0204887967556715}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.061900211, "wall_ts": 1798000620.6761498, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.116786698, "wall_ts": 1798000620.7310364, "delta": " recipe"}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.14216778, "wall_ts": 1798000620.7564175, "chunk_idx": 114, "bytes": 3528, "rms": 0.011776951141655445}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.142328501, "wall_ts": 1798000620.756578, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.197628048, "wall_ts": 1798000620.8118777, "delta": " if"}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.224286484, "wall_ts": 1798000620.8385363, "chunk_idx": 115, "bytes": 3528, "rms": 0.0039497497491538525}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.224431626, "wall_ts": 1798000620.8386815, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.278984797, "wall_ts": 1798000620.8932347, "delta": " you"}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.306612658, "wall_ts": 1798000620.9208622, "chunk_idx": 116, "bytes": 3528, "rms": 0.006111641880124807}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.30678389, "wall_ts": 1798000620.9210334, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.357562858, "wall_ts": 1798000620.9718127, "delta": "'d"}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.383780449, "wall_ts": 1798000620.9980302, "chunk_idx": 117, "bytes": 3528, "rms": 0.005817724857479334}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.383913021, "wall_ts": 1798000620.9981627, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.437867977, "wall_ts": 1798000621.0521176, "delta": " like"}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.464500921, "wall_ts": 1798000621.0787504, "chunk_idx": 118, "bytes": 3528, "rms": 0.0015797988744452596}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.464676952, "wall_ts": 1798000621.0789266, "delta": ""}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.51826508, "wall_ts": 1798000621.1325147, "delta": "."}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.543731013, "wall_ts": 1798000621.1579807, "chunk_idx": 119, "bytes": 3528, "rms": 0.00011385756806703284}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.54388964, "wall_ts": 1798000621.1581392, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.623019644, "wall_ts": 1798000621.2372692, "chunk_idx": 120, "bytes": 3528, "rms": 0.0002430102467769757}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.623165053, "wall_ts": 1798000621.2374146, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.703149991, "wall_ts": 1798000621.3173995, "chunk_idx": 121, "bytes": 3528, "rms": 0.0003189714334439486}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.703314599, "wall_ts": 1798000621.3175642, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.783382657, "wall_ts": 1798000621.3976324, "chunk_idx": 122, "bytes": 3528, "rms": 0.0003245071857236326}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.783553131, "wall_ts": 1798000621.3978028, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.862430548, "wall_ts": 1798000621.4766803, "chunk_idx": 123, "bytes": 3528, "rms": 0.0003476966230664402}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.862601032, "wall_ts": 1798000621.4768507, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598491.941615858, "wall_ts": 1798000621.5558655, "chunk_idx": 124, "bytes": 3528, "rms": 0.0003317166992928833}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598491.941783471, "wall_ts": 1798000621.5560331, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.022071246, "wall_ts": 1798000621.636321, "chunk_idx": 125, "bytes": 3528, "rms": 0.00021773551998194307}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.022230779, "wall_ts": 1798000621.6364806, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.102178409, "wall_ts": 1798000621.716428, "chunk_idx": 126, "bytes": 3528, "rms": 9.926925849867985e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.10233824, "wall_ts": 1798000621.7165878, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.182722094, "wall_ts": 1798000621.7969718, "chunk_idx": 127, "bytes": 3528, "rms": 9.657888585934415e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.182902092, "wall_ts": 1798000621.7971518, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.261622634, "wall_ts": 1798000621.8758724, "chunk_idx": 128, "bytes": 3528, "rms": 0.02568080835044384}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.261757007, "wall_ts": 1798000621.8760066, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.341724498, "wall_ts": 1798000621.955974, "chunk_idx": 129, "bytes": 3528, "rms": 0.03828257694840431}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.341877606, "wall_ts": 1798000621.9561272, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.421060806, "wall_ts": 1798000622.0353103, "chunk_idx": 130, "bytes": 3528, "rms": 0.0075780958868563175}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.421193086, "wall_ts": 1798000622.0354426, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.503517325, "wall_ts": 1798000622.1177669, "chunk_idx": 131, "bytes": 3528, "rms": 0.021413734182715416}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.503685916, "wall_ts": 1798000622.1179357, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.581422861, "wall_ts": 1798000622.1956725, "chunk_idx": 132, "bytes": 3528, "rms": 0.022272463887929916}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.581562476, "wall_ts": 1798000622.195812, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.662815783, "wall_ts": 1798000622.2770655, "chunk_idx": 133, "bytes": 3528, "rms": 0.012416268698871136}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.662983558, "wall_ts": 1798000622.2772331, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.740744559, "wall_ts": 1798000622.354994, "chunk_idx": 134, "bytes": 3528, "rms": 0.02231014519929886}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.740901635, "wall_ts": 1798000622.3551514, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.823390486, "wall_ts": 1798000622.4376402, "chunk_idx": 135, "bytes": 3528, "rms": 0.02440451830625534}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.823550146, "wall_ts": 1798000622.4377997, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.902354247, "wall_ts": 1798000622.516604, "chunk_idx": 136, "bytes": 3528, "rms": 0.023721842095255852}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.902515043, "wall_ts": 1798000622.5167646, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598492.982672527, "wall_ts": 1798000622.5969222, "chunk_idx": 137, "bytes": 3528, "rms": 0.008982921950519085}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598492.982835483, "wall_ts": 1798000622.5970852, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.062379521, "wall_ts": 1798000622.6766293, "chunk_idx": 138, "bytes": 3528, "rms": 0.008665692992508411}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.062535694, "wall_ts": 1798000622.6767855, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.141856486, "wall_ts": 1798000622.7561061, "chunk_idx": 139, "bytes": 3528, "rms": 0.014820688404142857}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.142025866, "wall_ts": 1798000622.7562754, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.222202627, "wall_ts": 1798000622.8364522, "chunk_idx": 140, "bytes": 3528, "rms": 0.005506116431206465}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.2223448, "wall_ts": 1798000622.8365943, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.300974294, "wall_ts": 1798000622.915224, "chunk_idx": 141, "bytes": 3528, "rms": 0.01723736897110939}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.301133089, "wall_ts": 1798000622.9153829, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.38248804, "wall_ts": 1798000622.9967377, "chunk_idx": 142, "bytes": 3528, "rms": 0.006361920852214098}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.382629889, "wall_ts": 1798000622.9968796, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.462744741, "wall_ts": 1798000623.0769944, "chunk_idx": 143, "bytes": 3528, "rms": 0.017540371045470238}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.462886569, "wall_ts": 1798000623.077136, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.54300669, "wall_ts": 1798000623.1572564, "chunk_idx": 144, "bytes": 3528, "rms": 0.026989884674549103}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.543174259, "wall_ts": 1798000623.157424, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.623127311, "wall_ts": 1798000623.237377, "chunk_idx": 145, "bytes": 3528, "rms": 0.0016554088797420263}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.623265282, "wall_ts": 1798000623.237515, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.702234698, "wall_ts": 1798000623.3164845, "chunk_idx": 146, "bytes": 3528, "rms": 0.013983465731143951}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.702396329, "wall_ts": 1798000623.3166459, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.781270201, "wall_ts": 1798000623.39552, "chunk_idx": 147, "bytes": 3528, "rms": 0.004252604674547911}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.781426658, "wall_ts": 1798000623.3956764, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.862661116, "wall_ts": 1798000623.4769108, "chunk_idx": 148, "bytes": 3528, "rms": 0.00787369254976511}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.86279424, "wall_ts": 1798000623.4770439, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598493.940620083, "wall_ts": 1798000623.5548697, "chunk_idx": 149, "bytes": 3528, "rms": 0.008016074076294899}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598493.940755861, "wall_ts": 1798000623.5550056, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.021844622, "wall_ts": 1798000623.636094, "chunk_idx": 150, "bytes": 3528, "rms": 0.007860797457396984}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.021999267, "wall_ts": 1798000623.6362488, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.102032304, "wall_ts": 1798000623.7162821, "chunk_idx": 151, "bytes": 3528, "rms": 0.009537676349282265}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.102165666, "wall_ts": 1798000623.7164152, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.181149909, "wall_ts": 1798000623.7953997, "chunk_idx": 152, "bytes": 3528, "rms": 0.00345041137188673}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.181293173, "wall_ts": 1798000623.7955427, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.262620447, "wall_ts": 1798000623.8768702, "chunk_idx": 153, "bytes": 3528, "rms": 0.0037972538266330957}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.262764479, "wall_ts": 1798000623.877014, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.340540053, "wall_ts": 1798000623.9547896, "chunk_idx": 154, "bytes": 3528, "rms": 0.004964305553585291}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.340682521, "wall_ts": 1798000623.9549322, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.422019213, "wall_ts": 1798000624.0362687, "chunk_idx": 155, "bytes": 3528, "rms": 0.012408921495079994}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.422161609, "wall_ts": 1798000624.036411, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.505321957, "wall_ts": 1798000624.1195717, "chunk_idx": 156, "bytes": 3528, "rms": 0.00695851631462574}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.505464303, "wall_ts": 1798000624.119714, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.587340135, "wall_ts": 1798000624.2015898, "chunk_idx": 157, "bytes": 3528, "rms": 0.004547386430203915}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.587520822, "wall_ts": 1798000624.2017705, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.664712486, "wall_ts": 1798000624.2789621, "chunk_idx": 158, "bytes": 3528, "rms": 0.010975486598908901}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.664864097, "wall_ts": 1798000624.2791138, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.746653555, "wall_ts": 1798000624.3609033, "chunk_idx": 159, "bytes": 3528, "rms": 0.004976737312972546}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.746814982, "wall_ts": 1798000624.3610647, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.82489092, "wall_ts": 1798000624.4391406, "chunk_idx": 160, "bytes": 3528, "rms": 0.013381057418882847}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.825040199, "wall_ts": 1798000624.4392898, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.905569271, "wall_ts": 1798000624.519819, "chunk_idx": 161, "bytes": 3528, "rms": 0.01220809854567051}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.905735417, "wall_ts": 1798000624.5199852, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598494.983884105, "wall_ts": 1798000624.5981338, "chunk_idx": 162, "bytes": 3528, "rms": 0.01061365008354187}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598494.984069418, "wall_ts": 1798000624.598319, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.064403219, "wall_ts": 1798000624.678653, "chunk_idx": 163, "bytes": 3528, "rms": 0.001467792666517198}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.064547589, "wall_ts": 1798000624.6787972, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.145407217, "wall_ts": 1798000624.759657, "chunk_idx": 164, "bytes": 3528, "rms": 0.0016111608128994703}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.145570349, "wall_ts": 1798000624.75982, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.229187887, "wall_ts": 1798000624.8434377, "chunk_idx": 165, "bytes": 3528, "rms": 0.00010474516602698714}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.229362801, "wall_ts": 1798000624.8436124, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.306123942, "wall_ts": 1798000624.9203734, "chunk_idx": 166, "bytes": 3528, "rms": 8.336077007697895e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.306274494, "wall_ts": 1798000624.9205241, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.385673399, "wall_ts": 1798000624.999923, "chunk_idx": 167, "bytes": 3528, "rms": 6.264448165893555e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.385825593, "wall_ts": 1798000625.0000753, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.466620921, "wall_ts": 1798000625.0808706, "chunk_idx": 168, "bytes": 3528, "rms": 0.00012403962318785489}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.46678966, "wall_ts": 1798000625.0810394, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.547279073, "wall_ts": 1798000625.1615288, "chunk_idx": 169, "bytes": 3528, "rms": 0.00014921691035851836}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.547423994, "wall_ts": 1798000625.1616738, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.623371815, "wall_ts": 1798000625.2376215, "chunk_idx": 170, "bytes": 3528, "rms": 0.00012377544771879911}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.623511513, "wall_ts": 1798000625.237761, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.703725809, "wall_ts": 1798000625.3179755, "chunk_idx": 171, "bytes": 3528, "rms": 0.00011577962141018361}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.703868572, "wall_ts": 1798000625.318118, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.782953103, "wall_ts": 1798000625.3972027, "chunk_idx": 172, "bytes": 3528, "rms": 6.271608435781673e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.783121966, "wall_ts": 1798000625.3973715, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.861927638, "wall_ts": 1798000625.4761775, "chunk_idx": 173, "bytes": 3528, "rms": 6.316067447187379e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.862091676, "wall_ts": 1798000625.4763412, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598495.94199022, "wall_ts": 1798000625.5562398, "chunk_idx": 174, "bytes": 3528, "rms": 2.3274184059118852e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598495.942168763, "wall_ts": 1798000625.5564184, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.022339274, "wall_ts": 1798000625.636589, "chunk_idx": 175, "bytes": 3528, "rms": 2.5853398256003857e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.022508265, "wall_ts": 1798000625.6367579, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.102608374, "wall_ts": 1798000625.7168581, "chunk_idx": 176, "bytes": 3528, "rms": 2.501266499166377e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.102785412, "wall_ts": 1798000625.717035, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.182105166, "wall_ts": 1798000625.7963548, "chunk_idx": 177, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.182290525, "wall_ts": 1798000625.7965403, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.261767454, "wall_ts": 1798000625.876017, "chunk_idx": 178, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.261938884, "wall_ts": 1798000625.8761885, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.342242354, "wall_ts": 1798000625.956492, "chunk_idx": 179, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.342423155, "wall_ts": 1798000625.9566727, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.423825001, "wall_ts": 1798000626.038075, "chunk_idx": 180, "bytes": 3528, "rms": 2.5086432287935168e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.424047091, "wall_ts": 1798000626.038297, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.505784839, "wall_ts": 1798000626.1200345, "chunk_idx": 181, "bytes": 3528, "rms": 2.505484371795319e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.505973172, "wall_ts": 1798000626.1202228, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.584876497, "wall_ts": 1798000626.199126, "chunk_idx": 182, "bytes": 3528, "rms": 2.507590761524625e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.585059038, "wall_ts": 1798000626.1993089, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.66509546, "wall_ts": 1798000626.279345, "chunk_idx": 183, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.665277214, "wall_ts": 1798000626.279527, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.744027343, "wall_ts": 1798000626.3582768, "chunk_idx": 184, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.744200933, "wall_ts": 1798000626.3584507, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.82329464, "wall_ts": 1798000626.4375443, "chunk_idx": 185, "bytes": 3528, "rms": 2.5096953322645277e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.823460529, "wall_ts": 1798000626.43771, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.90830165, "wall_ts": 1798000626.5225513, "chunk_idx": 186, "bytes": 3528, "rms": 2.211089122283738e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.908690331, "wall_ts": 1798000626.52294, "delta": ""}
+{"type": "response.output_audio.done", "mono_ts": 2598496.908695683, "wall_ts": 1798000626.5229452}
+{"type": "response.output_audio_transcript.done", "mono_ts": 2598496.908698372, "wall_ts": 1798000626.5229478}
+{"type": "response.content_part.done", "mono_ts": 2598496.908700279, "wall_ts": 1798000626.52295}
+{"type": "response.output_item.done", "mono_ts": 2598496.908885692, "wall_ts": 1798000626.5231352}
+{"type": "conversation.item.done", "mono_ts": 2598496.909211976, "wall_ts": 1798000626.5234616}
+{"type": "response.done", "mono_ts": 2598496.909605143, "wall_ts": 1798000626.5238547}
+{"type": "rate_limits.updated", "mono_ts": 2598496.909689504, "wall_ts": 1798000626.5239391}
+{"type": "response.listen", "mono_ts": 2598496.956446295, "wall_ts": 1798000626.570696}
+{"type": "response.created", "mono_ts": 2598496.981538094, "wall_ts": 1798000626.5957878}
+{"type": "conversation.item.added", "mono_ts": 2598496.981763163, "wall_ts": 1798000626.5960128}
+{"type": "conversation.item.created", "mono_ts": 2598496.98176677, "wall_ts": 1798000626.5960164}
+{"type": "response.output_item.added", "mono_ts": 2598496.981909767, "wall_ts": 1798000626.5961595}
+{"type": "response.content_part.added", "mono_ts": 2598496.981913003, "wall_ts": 1798000626.5961626}
+{"type": "response.speak", "mono_ts": 2598496.981915683, "wall_ts": 1798000626.5961654}
+{"type": "response.output_audio.delta", "mono_ts": 2598496.982144283, "wall_ts": 1798000626.596394, "chunk_idx": 187, "bytes": 3528, "rms": 8.704763604328036e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598496.982323591, "wall_ts": 1798000626.596573, "delta": ""}
+{"type": "input_audio_buffer.speech_stopped", "mono_ts": 2598496.997192878, "wall_ts": 1798000626.6114423}
+{"type": "conversation.item.added", "mono_ts": 2598496.99732912, "wall_ts": 1798000626.611579}
+{"type": "conversation.item.created", "mono_ts": 2598496.997429372, "wall_ts": 1798000626.611679}
+{"type": "input_audio_buffer.committed", "mono_ts": 2598496.9974329, "wall_ts": 1798000626.6116827}
+{"type": "conversation.item.done", "mono_ts": 2598496.997508672, "wall_ts": 1798000626.6117582}
+{"type": "response.output_audio.delta", "mono_ts": 2598497.062520443, "wall_ts": 1798000626.6767702, "chunk_idx": 188, "bytes": 3528, "rms": 2.38345473917434e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598497.062708458, "wall_ts": 1798000626.6769583, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598497.304460155, "wall_ts": 1798000626.9187102, "chunk_idx": 189, "bytes": 3528, "rms": 2.5483162971795537e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598497.30467377, "wall_ts": 1798000626.9189236, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598497.383344055, "wall_ts": 1798000626.9975939, "chunk_idx": 190, "bytes": 3528, "rms": 2.5033761630766094e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598497.383525287, "wall_ts": 1798000626.9977748, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598497.465944031, "wall_ts": 1798000627.0801938, "chunk_idx": 191, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598497.466152791, "wall_ts": 1798000627.0804024, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598497.545378653, "wall_ts": 1798000627.1596286, "chunk_idx": 192, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598497.545545797, "wall_ts": 1798000627.1597955, "delta": ""}
+{"type": "response.output_audio.delta", "mono_ts": 2598497.623234698, "wall_ts": 1798000627.2374845, "chunk_idx": 193, "bytes": 3528, "rms": 2.5065377485589124e-05}
+{"type": "response.output_audio_transcript.delta", "mono_ts": 2598497.623449355, "wall_ts": 1798000627.237699, "delta": ""}
+{"type": "session.closed", "mono_ts": 2598499.998762946, "wall_ts": 1798000629.613013}

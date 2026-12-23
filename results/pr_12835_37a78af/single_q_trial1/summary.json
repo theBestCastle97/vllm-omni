@@ -1,0 +1,85 @@
+{
+  "session_id": "duplex-6dc0b09cf33a4ed8bbc998f2046ac3c5",
+  "input_wav": "/data1/cuigeng/.cache/huggingface/hub/models--nvidia--NVIDIA-NemotronLabs-VoiceChat-11B/snapshots/443794ea956ef0065f001967ffd00e77f519cb39/turn_taking.wav",
+  "single_question": true,
+  "total_frames": 174,
+  "question_start_frame": 25,
+  "question_end_frame": 49,
+  "question_duration_s": 1.92,
+  "stream_start_wall": 1798000550.876989,
+  "num_audio_chunks": 207,
+  "num_nonsilent_chunks_after_q_start": 31,
+  "num_speak_events": 3,
+  "num_done_events": 2,
+  "transcript": "Hi! How can I help you today?I can give you a simple recipe. Would you like that?",
+  "nonsilent_rms_threshold": 0.005,
+  "first_audio_chunk_from_session_start_s": 1.0417,
+  "first_text_from_q_end_s": -1.7976,
+  "first_nonsilent_audio_from_q_end_s": -1.7718,
+  "first_nonsilent_audio_from_session_start_s": 2.0686,
+  "first_nonsilent_audio_chunk_idx": 24,
+  "first_nonsilent_audio_rms": 0.025331,
+  "text_to_nonsilent_audio_lag_s": 0.0258,
+  "first_10_nonsilent_chunks": [
+    {
+      "chunk_idx": 24,
+      "from_q_end_s": -1.7718,
+      "from_start_s": 2.0686,
+      "rms": 0.02533
+    },
+    {
+      "chunk_idx": 25,
+      "from_q_end_s": -1.6905,
+      "from_start_s": 2.1499,
+      "rms": 0.03348
+    },
+    {
+      "chunk_idx": 26,
+      "from_q_end_s": -1.6126,
+      "from_start_s": 2.2278,
+      "rms": 0.02127
+    },
+    {
+      "chunk_idx": 27,
+      "from_q_end_s": -1.5253,
+      "from_start_s": 2.3151,
+      "rms": 0.01225
+    },
+    {
+      "chunk_idx": 32,
+      "from_q_end_s": -1.1249,
+      "from_start_s": 2.7155,
+      "rms": 0.025
+    },
+    {
+      "chunk_idx": 33,
+      "from_q_end_s": -1.0443,
+      "from_start_s": 2.7961,
+      "rms": 0.01971
+    },
+    {
+      "chunk_idx": 60,
+      "from_q_end_s": 1.118,
+      "from_start_s": 4.9584,
+      "rms": 0.02577
+    },
+    {
+      "chunk_idx": 61,
+      "from_q_end_s": 1.1948,
+      "from_start_s": 5.0352,
+      "rms": 0.01177
+    },
+    {
+      "chunk_idx": 62,
+      "from_q_end_s": 1.2766,
+      "from_start_s": 5.117,
+      "rms": 0.01591
+    },
+    {
+      "chunk_idx": 63,
+      "from_q_end_s": 1.3573,
+      "from_start_s": 5.1977,
+      "rms": 0.02383
+    }
+  ]
+}

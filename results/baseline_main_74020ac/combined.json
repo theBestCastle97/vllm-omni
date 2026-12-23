@@ -1,0 +1,574 @@
+{
+  "label": "baseline_main_74020ac",
+  "repo_dir": "/data1/cuigeng/source/vllm-omni",
+  "trials": {
+    "single_q_trial1": {
+      "session_id": "duplex-7cd24e5772c746c080004621eebaebcc",
+      "input_wav": "/data1/cuigeng/.cache/huggingface/hub/models--nvidia--NVIDIA-NemotronLabs-VoiceChat-11B/snapshots/443794ea956ef0065f001967ffd00e77f519cb39/turn_taking.wav",
+      "single_question": true,
+      "total_frames": 174,
+      "question_start_frame": 25,
+      "question_end_frame": 49,
+      "question_duration_s": 1.92,
+      "stream_start_wall": 1798000313.132807,
+      "num_audio_chunks": 171,
+      "num_nonsilent_chunks_after_q_start": 26,
+      "num_speak_events": 3,
+      "num_done_events": 2,
+      "transcript": "Hi! How can I help you today?I can give you a simple recipe. Would you like that?",
+      "nonsilent_rms_threshold": 0.005,
+      "first_audio_chunk_from_session_start_s": 4.2472,
+      "first_text_from_q_end_s": -1.793,
+      "first_nonsilent_audio_from_q_end_s": 0.8709,
+      "first_nonsilent_audio_from_session_start_s": 4.7118,
+      "first_nonsilent_audio_chunk_idx": 21,
+      "first_nonsilent_audio_rms": 0.007221,
+      "text_to_nonsilent_audio_lag_s": 2.6639,
+      "first_10_nonsilent_chunks": [
+        {
+          "chunk_idx": 21,
+          "from_q_end_s": 0.8709,
+          "from_start_s": 4.7118,
+          "rms": 0.00722
+        },
+        {
+          "chunk_idx": 22,
+          "from_q_end_s": 0.9554,
+          "from_start_s": 4.7963,
+          "rms": 0.03791
+        },
+        {
+          "chunk_idx": 23,
+          "from_q_end_s": 1.031,
+          "from_start_s": 4.8719,
+          "rms": 0.03022
+        },
+        {
+          "chunk_idx": 24,
+          "from_q_end_s": 1.1094,
+          "from_start_s": 4.9503,
+          "rms": 0.02533
+        },
+        {
+          "chunk_idx": 25,
+          "from_q_end_s": 1.1991,
+          "from_start_s": 5.04,
+          "rms": 0.03282
+        },
+        {
+          "chunk_idx": 26,
+          "from_q_end_s": 1.2748,
+          "from_start_s": 5.1157,
+          "rms": 0.02031
+        },
+        {
+          "chunk_idx": 27,
+          "from_q_end_s": 1.353,
+          "from_start_s": 5.1939,
+          "rms": 0.01147
+        },
+        {
+          "chunk_idx": 32,
+          "from_q_end_s": 1.755,
+          "from_start_s": 5.5959,
+          "rms": 0.01005
+        },
+        {
+          "chunk_idx": 33,
+          "from_q_end_s": 1.8325,
+          "from_start_s": 5.6734,
+          "rms": 0.01509
+        },
+        {
+          "chunk_idx": 60,
+          "from_q_end_s": 3.9929,
+          "from_start_s": 7.8338,
+          "rms": 0.02552
+        }
+      ]
+    },
+    "single_q_trial2": {
+      "session_id": "duplex-5b1c9b2961994a21bd18e5e8f326e766",
+      "input_wav": "/data1/cuigeng/.cache/huggingface/hub/models--nvidia--NVIDIA-NemotronLabs-VoiceChat-11B/snapshots/443794ea956ef0065f001967ffd00e77f519cb39/turn_taking.wav",
+      "single_question": true,
+      "total_frames": 174,
+      "question_start_frame": 25,
+      "question_end_frame": 49,
+      "question_duration_s": 1.92,
+      "stream_start_wall": 1798000343.8368654,
+      "num_audio_chunks": 171,
+      "num_nonsilent_chunks_after_q_start": 32,
+      "num_speak_events": 3,
+      "num_done_events": 2,
+      "transcript": "Hi! How can I help you today?I can give you a simple recipe. Would you like that?",
+      "nonsilent_rms_threshold": 0.005,
+      "first_audio_chunk_from_session_start_s": 3.0308,
+      "first_text_from_q_end_s": -1.796,
+      "first_nonsilent_audio_from_q_end_s": 0.9495,
+      "first_nonsilent_audio_from_session_start_s": 4.7899,
+      "first_nonsilent_audio_chunk_idx": 22,
+      "first_nonsilent_audio_rms": 0.060664,
+      "text_to_nonsilent_audio_lag_s": 2.7455,
+      "first_10_nonsilent_chunks": [
+        {
+          "chunk_idx": 22,
+          "from_q_end_s": 0.9495,
+          "from_start_s": 4.7899,
+          "rms": 0.06066
+        },
+        {
+          "chunk_idx": 23,
+          "from_q_end_s": 1.0292,
+          "from_start_s": 4.8696,
+          "rms": 0.05457
+        },
+        {
+          "chunk_idx": 24,
+          "from_q_end_s": 1.111,
+          "from_start_s": 4.9514,
+          "rms": 0.03983
+        },
+        {
+          "chunk_idx": 25,
+          "from_q_end_s": 1.1904,
+          "from_start_s": 5.0307,
+          "rms": 0.03282
+        },
+        {
+          "chunk_idx": 26,
+          "from_q_end_s": 1.2696,
+          "from_start_s": 5.11,
+          "rms": 0.03265
+        },
+        {
+          "chunk_idx": 27,
+          "from_q_end_s": 1.3477,
+          "from_start_s": 5.188,
+          "rms": 0.02423
+        },
+        {
+          "chunk_idx": 28,
+          "from_q_end_s": 1.4282,
+          "from_start_s": 5.2685,
+          "rms": 0.01161
+        },
+        {
+          "chunk_idx": 59,
+          "from_q_end_s": 3.9114,
+          "from_start_s": 7.7517,
+          "rms": 0.01323
+        },
+        {
+          "chunk_idx": 60,
+          "from_q_end_s": 3.9909,
+          "from_start_s": 7.8312,
+          "rms": 0.02381
+        },
+        {
+          "chunk_idx": 62,
+          "from_q_end_s": 4.1496,
+          "from_start_s": 7.99,
+          "rms": 0.02855
+        }
+      ]
+    },
+    "turn_taking_190": {
+      "session_id": "duplex-dd8a1e62e2f5458999d5e0c949f12e19",
+      "input_wav": "/data1/cuigeng/.cache/huggingface/hub/models--nvidia--NVIDIA-NemotronLabs-VoiceChat-11B/snapshots/443794ea956ef0065f001967ffd00e77f519cb39/turn_taking.wav",
+      "single_question": false,
+      "total_frames": 190,
+      "question_start_frame": 17,
+      "question_end_frame": 21,
+      "question_duration_s": 0.32,
+      "stream_start_wall": 1798000374.1459088,
+      "num_audio_chunks": 158,
+      "num_nonsilent_chunks_after_q_start": 52,
+      "num_speak_events": 3,
+      "num_done_events": 2,
+      "transcript": "Hello! How can I help you today?Yes, I can share a simple chocolate chip recipe if you'd like.",
+      "nonsilent_rms_threshold": 0.005,
+      "first_audio_chunk_from_session_start_s": 3.0311,
+      "first_text_from_q_end_s": 0.605,
+      "first_nonsilent_audio_from_q_end_s": 4.2284,
+      "first_nonsilent_audio_from_session_start_s": 5.8295,
+      "first_nonsilent_audio_chunk_idx": 35,
+      "first_nonsilent_audio_rms": 0.005692,
+      "text_to_nonsilent_audio_lag_s": 3.6234,
+      "first_10_nonsilent_chunks": [
+        {
+          "chunk_idx": 35,
+          "from_q_end_s": 4.2284,
+          "from_start_s": 5.8295,
+          "rms": 0.00569
+        },
+        {
+          "chunk_idx": 36,
+          "from_q_end_s": 4.3086,
+          "from_start_s": 5.9097,
+          "rms": 0.02062
+        },
+        {
+          "chunk_idx": 37,
+          "from_q_end_s": 4.3901,
+          "from_start_s": 5.9912,
+          "rms": 0.03817
+        },
+        {
+          "chunk_idx": 38,
+          "from_q_end_s": 4.4707,
+          "from_start_s": 6.0718,
+          "rms": 0.04252
+        },
+        {
+          "chunk_idx": 39,
+          "from_q_end_s": 4.5511,
+          "from_start_s": 6.1522,
+          "rms": 0.0274
+        },
+        {
+          "chunk_idx": 40,
+          "from_q_end_s": 4.6306,
+          "from_start_s": 6.2317,
+          "rms": 0.01149
+        },
+        {
+          "chunk_idx": 51,
+          "from_q_end_s": 5.5054,
+          "from_start_s": 7.1065,
+          "rms": 0.03172
+        },
+        {
+          "chunk_idx": 52,
+          "from_q_end_s": 5.5893,
+          "from_start_s": 7.1904,
+          "rms": 0.00532
+        },
+        {
+          "chunk_idx": 53,
+          "from_q_end_s": 5.6697,
+          "from_start_s": 7.2708,
+          "rms": 0.02115
+        },
+        {
+          "chunk_idx": 54,
+          "from_q_end_s": 5.7486,
+          "from_start_s": 7.3497,
+          "rms": 0.02443
+        }
+      ]
+    }
+  },
+  "observer": {
+    "stage1_first_schedules": [
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LTJmYzQxZGM5OWExOTQxYzJiMzFjZjI2ZjExNWRiZmE2.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000304.104782,
+        "mono_ts": 2598174.490533333,
+        "pid": 1098
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LTdjZDI0ZTU3NzJjNzQ2YzA4MDAwNDYyMWVlYmFlYmNj.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000313.2049422,
+        "mono_ts": 2598183.590693476,
+        "pid": 1098
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LTViMWM5YjI5NjE5OTRhMjFiZDE4ZTVlOGYzMjZlNzY2.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000343.9019976,
+        "mono_ts": 2598214.287748631,
+        "pid": 1098
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LWRkOGExZTYyZTJmNTQ1ODk5OWQ1ZTBjOTQ5ZjEyZTE5.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000374.212532,
+        "mono_ts": 2598244.598283162,
+        "pid": 1098
+      }
+    ],
+    "all_first_schedules": [
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 0,
+        "req_id": "duplex-s.ZHVwbGV4LTJmYzQxZGM5OWExOTQxYzJiMzFjZjI2ZjExNWRiZmE2.e.0.r.stage0",
+        "scheduled_tokens": 57,
+        "num_tokens": 57,
+        "num_prompt_tokens": 57,
+        "num_computed_tokens": 57,
+        "wall_ts": 1798000303.3369298,
+        "mono_ts": 2598173.72268112,
+        "pid": 522
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LTJmYzQxZGM5OWExOTQxYzJiMzFjZjI2ZjExNWRiZmE2.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000304.104782,
+        "mono_ts": 2598174.490533333,
+        "pid": 1098
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 0,
+        "req_id": "duplex-s.ZHVwbGV4LTdjZDI0ZTU3NzJjNzQ2YzA4MDAwNDYyMWVlYmFlYmNj.e.0.r.stage0",
+        "scheduled_tokens": 14,
+        "num_tokens": 14,
+        "num_prompt_tokens": 14,
+        "num_computed_tokens": 14,
+        "wall_ts": 1798000313.1355648,
+        "mono_ts": 2598183.521315951,
+        "pid": 522
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LTdjZDI0ZTU3NzJjNzQ2YzA4MDAwNDYyMWVlYmFlYmNj.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000313.2049422,
+        "mono_ts": 2598183.590693476,
+        "pid": 1098
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 0,
+        "req_id": "duplex-s.ZHVwbGV4LTViMWM5YjI5NjE5OTRhMjFiZDE4ZTVlOGYzMjZlNzY2.e.0.r.stage0",
+        "scheduled_tokens": 14,
+        "num_tokens": 14,
+        "num_prompt_tokens": 14,
+        "num_computed_tokens": 14,
+        "wall_ts": 1798000343.8396947,
+        "mono_ts": 2598214.225445834,
+        "pid": 522
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LTViMWM5YjI5NjE5OTRhMjFiZDE4ZTVlOGYzMjZlNzY2.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000343.9019976,
+        "mono_ts": 2598214.287748631,
+        "pid": 1098
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 0,
+        "req_id": "duplex-s.ZHVwbGV4LWRkOGExZTYyZTJmNTQ1ODk5OWQ1ZTBjOTQ5ZjEyZTE5.e.0.r.stage0",
+        "scheduled_tokens": 14,
+        "num_tokens": 14,
+        "num_prompt_tokens": 14,
+        "num_computed_tokens": 14,
+        "wall_ts": 1798000374.148656,
+        "mono_ts": 2598244.53440692,
+        "pid": 522
+      },
+      {
+        "event": "scheduler_first_step",
+        "stage_id": 1,
+        "req_id": "duplex-s.ZHVwbGV4LWRkOGExZTYyZTJmNTQ1ODk5OWQ1ZTBjOTQ5ZjEyZTE5.e.0.r.stage0",
+        "scheduled_tokens": 1,
+        "num_tokens": 1,
+        "num_prompt_tokens": 1,
+        "num_computed_tokens": 1,
+        "wall_ts": 1798000374.212532,
+        "mono_ts": 2598244.598283162,
+        "pid": 1098
+      }
+    ],
+    "talker_requests": {
+      "duplex-s.ZHVwbGV4LTJmYzQxZGM5OWExOTQxYzJiMzFjZjI2ZjExNWRiZmE2.e.0.r.stage0": {
+        "total_calls": 1,
+        "init_len": 37,
+        "prefill_step_count": 1,
+        "prefill_steps_first_5": [
+          {
+            "call_idx": 0,
+            "offset": 0,
+            "span": 1,
+            "elapsed_s": 0.0
+          }
+        ],
+        "first_live_step": null,
+        "live_lag_min": null,
+        "live_lag_median": null,
+        "live_lag_max": null
+      },
+      "duplex-s.ZHVwbGV4LTdjZDI0ZTU3NzJjNzQ2YzA4MDAwNDYyMWVlYmFlYmNj.e.0.r.stage0": {
+        "total_calls": 208,
+        "init_len": 37,
+        "prefill_step_count": 37,
+        "prefill_steps_first_5": [
+          {
+            "call_idx": 0,
+            "offset": 0,
+            "span": 1,
+            "elapsed_s": 0.0
+          },
+          {
+            "call_idx": 1,
+            "offset": 1,
+            "span": 1,
+            "elapsed_s": 0.0597
+          },
+          {
+            "call_idx": 2,
+            "offset": 2,
+            "span": 1,
+            "elapsed_s": 0.1331
+          },
+          {
+            "call_idx": 3,
+            "offset": 3,
+            "span": 1,
+            "elapsed_s": 0.2126
+          },
+          {
+            "call_idx": 4,
+            "offset": 4,
+            "span": 1,
+            "elapsed_s": 0.2915
+          }
+        ],
+        "first_live_step": {
+          "call_idx": 37,
+          "offset": 37,
+          "span": 1,
+          "step": 1,
+          "timeline_len": 39,
+          "elapsed_from_first_s": 2.9357
+        },
+        "live_lag_min": 38,
+        "live_lag_median": 38,
+        "live_lag_max": 38
+      },
+      "duplex-s.ZHVwbGV4LTViMWM5YjI5NjE5OTRhMjFiZDE4ZTVlOGYzMjZlNzY2.e.0.r.stage0": {
+        "total_calls": 209,
+        "init_len": 37,
+        "prefill_step_count": 37,
+        "prefill_steps_first_5": [
+          {
+            "call_idx": 0,
+            "offset": 0,
+            "span": 1,
+            "elapsed_s": 0.0
+          },
+          {
+            "call_idx": 1,
+            "offset": 1,
+            "span": 1,
+            "elapsed_s": 0.0621
+          },
+          {
+            "call_idx": 2,
+            "offset": 2,
+            "span": 1,
+            "elapsed_s": 0.1373
+          },
+          {
+            "call_idx": 3,
+            "offset": 3,
+            "span": 1,
+            "elapsed_s": 0.2174
+          },
+          {
+            "call_idx": 4,
+            "offset": 4,
+            "span": 1,
+            "elapsed_s": 0.2971
+          }
+        ],
+        "first_live_step": {
+          "call_idx": 37,
+          "offset": 37,
+          "span": 1,
+          "step": 1,
+          "timeline_len": 39,
+          "elapsed_from_first_s": 2.9371
+        },
+        "live_lag_min": 38,
+        "live_lag_median": 38,
+        "live_lag_max": 38
+      },
+      "duplex-s.ZHVwbGV4LWRkOGExZTYyZTJmNTQ1ODk5OWQ1ZTBjOTQ5ZjEyZTE5.e.0.r.stage0": {
+        "total_calls": 195,
+        "init_len": 37,
+        "prefill_step_count": 37,
+        "prefill_steps_first_5": [
+          {
+            "call_idx": 0,
+            "offset": 0,
+            "span": 1,
+            "elapsed_s": 0.0
+          },
+          {
+            "call_idx": 1,
+            "offset": 1,
+            "span": 1,
+            "elapsed_s": 0.062
+          },
+          {
+            "call_idx": 2,
+            "offset": 2,
+            "span": 1,
+            "elapsed_s": 0.1345
+          },
+          {
+            "call_idx": 3,
+            "offset": 3,
+            "span": 1,
+            "elapsed_s": 0.2149
+          },
+          {
+            "call_idx": 4,
+            "offset": 4,
+            "span": 1,
+            "elapsed_s": 0.2953
+          }
+        ],
+        "first_live_step": {
+          "call_idx": 37,
+          "offset": 37,
+          "span": 1,
+          "step": 1,
+          "timeline_len": 39,
+          "elapsed_from_first_s": 2.9354
+        },
+        "live_lag_min": 38,
+        "live_lag_median": 38,
+        "live_lag_max": 38
+      }
+    }
+  }
+}
