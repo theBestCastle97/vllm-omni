@@ -1,0 +1,193 @@
+{
+  "schema": "pr12835_utterance_annotations_v1",
+  "rms_threshold": 0.005,
+  "burst_gap_chunks": 8,
+  "chunk_duration_s": 0.08,
+  "notes": [
+    "All chunk ranges correspond to contiguous RMS >= 0.005 bursts (gap >= 8 quiet chunks) recomputed directly from the existing output.wav files.",
+    "turn_taking_190 spoken content was confirmed both by direct audio review and independently by @twu3202 using Whisper large-v3 and small (PR #12835 review 6490490634).",
+    "In pr_12835_37a78af/turn_taking_190/output.wav, Turn 1 ('Hello! How can I help you today?') has no audible greeting (max chunk RMS 0.00073 across chunks 0..109) despite the thinker emitting the greeting text; the Turn 2 timing comparison is therefore scoped specifically to the recipe answer ('Yes, ...')."
+  ],
+  "recordings": {
+    "baseline_main_74020ac/single_q_trial1": {
+      "session_id": "duplex-7cd24e5772c746c080004621eebaebcc",
+      "missing_audible_turns": [],
+      "notes": "After chunk 77 ('I can give you a simple recipe.'), the trailing clause ('Would you like that?') stays below RMS 0.005 (max RMS 0.00279).",
+      "bursts": [
+        {
+          "turn_id": "greeting",
+          "role": "turn_start",
+          "start_chunk": 21,
+          "end_chunk": 33,
+          "wav_start_s": 1.68,
+          "wav_end_s": 2.72,
+          "spoken_text": "Hi! How can... (cut off on user speech)"
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "turn_start",
+          "start_chunk": 60,
+          "end_chunk": 77,
+          "wav_start_s": 4.8,
+          "wav_end_s": 6.24,
+          "spoken_text": "I can give you a simple recipe."
+        }
+      ]
+    },
+    "pr_12835_37a78af/single_q_trial1": {
+      "session_id": "duplex-6dc0b09cf33a4ed8bbc998f2046ac3c5",
+      "missing_audible_turns": [],
+      "bursts": [
+        {
+          "turn_id": "greeting",
+          "role": "turn_start",
+          "start_chunk": 21,
+          "end_chunk": 33,
+          "wav_start_s": 1.68,
+          "wav_end_s": 2.72,
+          "spoken_text": "Hi! How can... (cut off on user speech)"
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "turn_start",
+          "start_chunk": 60,
+          "end_chunk": 94,
+          "wav_start_s": 4.8,
+          "wav_end_s": 7.6,
+          "spoken_text": "I can give you a simple recipe. Would you like that?"
+        }
+      ]
+    },
+    "baseline_main_74020ac/single_q_trial2": {
+      "session_id": "duplex-5b1c9b2961994a21bd18e5e8f326e766",
+      "missing_audible_turns": [],
+      "bursts": [
+        {
+          "turn_id": "greeting",
+          "role": "turn_start",
+          "start_chunk": 22,
+          "end_chunk": 28,
+          "wav_start_s": 1.76,
+          "wav_end_s": 2.32,
+          "spoken_text": "Hi!"
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "turn_start",
+          "start_chunk": 59,
+          "end_chunk": 77,
+          "wav_start_s": 4.72,
+          "wav_end_s": 6.24,
+          "spoken_text": "I can give you a simple recipe."
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "continuation",
+          "start_chunk": 86,
+          "end_chunk": 94,
+          "wav_start_s": 6.88,
+          "wav_end_s": 7.6,
+          "spoken_text": "Would you like that?"
+        }
+      ]
+    },
+    "pr_12835_37a78af/single_q_trial2": {
+      "session_id": "duplex-a4839073e3f14218a33b756a53109fde",
+      "missing_audible_turns": [],
+      "bursts": [
+        {
+          "turn_id": "greeting",
+          "role": "turn_start",
+          "start_chunk": 21,
+          "end_chunk": 29,
+          "wav_start_s": 1.68,
+          "wav_end_s": 2.4,
+          "spoken_text": "Hi!"
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "turn_start",
+          "start_chunk": 60,
+          "end_chunk": 78,
+          "wav_start_s": 4.8,
+          "wav_end_s": 6.32,
+          "spoken_text": "I can give you a simple recipe."
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "continuation",
+          "start_chunk": 90,
+          "end_chunk": 98,
+          "wav_start_s": 7.2,
+          "wav_end_s": 7.92,
+          "spoken_text": "Would you like that?"
+        }
+      ]
+    },
+    "baseline_main_74020ac/turn_taking_190": {
+      "session_id": "duplex-dd8a1e62e2f5458999d5e0c949f12e19",
+      "missing_audible_turns": [],
+      "bursts": [
+        {
+          "turn_id": "greeting",
+          "role": "turn_start",
+          "start_chunk": 35,
+          "end_chunk": 40,
+          "wav_start_s": 2.8,
+          "wav_end_s": 3.28,
+          "spoken_text": "Hello."
+        },
+        {
+          "turn_id": "greeting",
+          "role": "continuation",
+          "start_chunk": 51,
+          "end_chunk": 63,
+          "wav_start_s": 4.08,
+          "wav_end_s": 5.12,
+          "spoken_text": "How can I help you today?"
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "turn_start",
+          "start_chunk": 109,
+          "end_chunk": 150,
+          "wav_start_s": 8.72,
+          "wav_end_s": 12.08,
+          "spoken_text": "Yes, I can share a simple chocolate chip recipe if you'd like."
+        }
+      ]
+    },
+    "pr_12835_37a78af/turn_taking_190": {
+      "session_id": "duplex-924dd5e33ad74979b624b5ce4d879376",
+      "missing_audible_turns": [
+        {
+          "turn_id": "greeting",
+          "text_transcript": "Hello! How can I help you today?",
+          "chunks_checked": [0, 109],
+          "max_chunk_rms": 0.000728,
+          "note": "Thinker emitted greeting text at t=2.203s, but talker produced no audible greeting (max chunk RMS 0.00073 < 0.005). Timing comparison for turn_taking_190 is therefore scoped strictly to the Turn 2 recipe_reply ('Yes, ...')."
+        }
+      ],
+      "bursts": [
+        {
+          "turn_id": "recipe_reply",
+          "role": "turn_start",
+          "start_chunk": 110,
+          "end_chunk": 117,
+          "wav_start_s": 8.8,
+          "wav_end_s": 9.44,
+          "spoken_text": "Yes."
+        },
+        {
+          "turn_id": "recipe_reply",
+          "role": "continuation",
+          "start_chunk": 128,
+          "end_chunk": 162,
+          "wav_start_s": 10.24,
+          "wav_end_s": 13.04,
+          "spoken_text": "I can share a simple chocolate chip recipe if you'd like."
+        }
+      ]
+    }
+  }
+}

@@ -17,9 +17,21 @@ Each side (`baseline_main_74020ac` and `pr_12835_37a78af`) contains:
   - `events.jsonl`: Timestamped (`mono_ts`, `wall_ts`) client event records, including every `response.output_audio.delta` (`chunk_idx`, `bytes`, `rms`) and `response.output_audio_transcript.delta` (`delta`).
   - `summary.json`: Per-session metadata (`session_id`, `stream_start_wall`, frame boundaries, transcript, summary metrics).
 
-Also included for completeness:
-- `verify_artifacts.py`: Zero-dependency Python 3 verifier that recomputes per-chunk RMS directly from `output.wav` + `events.jsonl`, checks transcript identity, and reproduces the Stage 1 span and client latency numbers.
+Also included for offline verification:
+- `utterance_annotations.json`: Per-burst spoken utterance boundaries, WAV/receive timestamps, and spoken text across all 6 existing clips (with `turn_taking_190` also independently confirmed via Whisper large-v3/small by `@twu3202`), explicitly flagging the missing audible Turn 1 greeting in `pr_12835_37a78af/turn_taking_190/output.wav` (`max_rms=0.00073` across chunks `0..109`).
+- `verify_artifacts.py`: Zero-dependency Python 3 verifier that recomputes per-chunk RMS directly from `output.wav` + `events.jsonl`, verifies every annotated burst boundary, aligns comparisons by `turn_id` (`greeting` / `recipe_reply`), flags missing audible turns, and reproduces the Stage 1 span and client latency tables.
 - `bench_duplex.py`, `extract_turn_latencies.py`, `analyze_obs.py`, `observer/sitecustomize.py`: The exact benchmark/observer scripts used during the run.
+
+## Spoken-Turn Alignment Across All 6 Existing Clips
+
+| Trial | Spoken Turn | Baseline `74020ac` Chunks (Recv Time) | PR #12835 `37a78af` Chunks (Recv Time) | Notes |
+|---|---|---|---|---|
+| `single_q_trial1` | Greeting (`"Hi! How can..."`) | `21–33` (`4.712–5.673 s`) | `21–33` (`1.829–2.796 s`) | Same spoken greeting cut off on user speech |
+| `single_q_trial1` | Recipe reply (`"I can give you a simple recipe..."`) | `60–77` (`7.834–9.198 s`) | `60–94` (`4.958–7.667 s`) | Same start at chunk 60; baseline trailing clause stays `< 0.005` RMS (`0.00279`) |
+| `single_q_trial2` | Greeting (`"Hi!"`) | `22–28` (`4.790–5.269 s`) | `21–29` (`1.829–2.470 s`) | Same spoken greeting |
+| `single_q_trial2` | Recipe reply (`"I can give you a simple recipe."` / `"Would you like that?"`) | `59–77` (`7.752–9.189 s`), `86–94` (`9.912–10.550 s`) | `60–78` (`4.951–6.387 s`), `90–98` (`7.347–7.989 s`) | Same two-clause reply |
+| `turn_taking_190` | Turn 1 greeting (`"Hello! How can I help you today?"`) | `35–40` (`"Hello"`), `51–63` (`"How can I help you today?"`) | **No audible greeting** (`max RMS 0.00073` across `0–109`) | Greeting text emitted at `2.203 s`; flagged separately, excluded from latency comparison |
+| `turn_taking_190` | Turn 2 recipe reply (`"Yes, I can share a simple chocolate chip recipe if you'd like."`) | `109–150` (`11.752–15.030 s`) | `110–117` (`"Yes"`, `8.949–9.510 s`), `128–162` (rest, `10.388–13.110 s`) | Both start with spoken `"Yes"`; timing comparison scoped to this reply |
 
 ## Session ID Mapping (Client Session ↔ Stage 1 `observer.jsonl`)
 

@@ -2,9 +2,10 @@
 """Zero-dependency verifier for PR #12835 Nemotron VoiceChat H20 benchmark artifacts.
 
 Recomputes per-chunk RMS directly from each paired `output.wav` (22,050 Hz, 16-bit PCM mono)
-using the chunk byte lengths in `events.jsonl`, verifies RMS >= 0.005 first-non-silent
-timings and word-for-word transcript parity, and summarizes the Stage 1 scheduler +
-`_native_preprocess` span traces from `observer.jsonl`.
+using the chunk byte lengths in `events.jsonl`, verifies every burst against the explicit
+spoken-utterance boundaries in `utterance_annotations.json`, checks word-for-word text
+transcript parity, flags missing audible turns (e.g. `pr_12835_37a78af/turn_taking_190`
+Turn 1 greeting), and summarizes the Stage 1 scheduler + `_native_preprocess` span traces.
 """
 
 from __future__ import annotations
@@ -18,7 +19,9 @@ import wave
 from collections import defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent / "results"
+BASE_DIR = Path(__file__).resolve().parent
+ROOT = BASE_DIR / "results"
+ANNOTATIONS_PATH = BASE_DIR / "utterance_annotations.json"
 RMS_THRESHOLD = 0.005
 BURST_GAP_CHUNKS = 8
 
@@ -33,7 +36,7 @@ def _pcm16_rms(chunk_bytes: bytes) -> float:
     return math.sqrt(sum((s / 32768.0) ** 2 for s in samples) / len(samples))
 
 
-def verify_trial(trial_dir: Path) -> dict:
+def verify_trial(trial_dir: Path, rec_ann: dict) -> dict:
     summary = json.loads((trial_dir / "summary.json").read_text(encoding="utf-8"))
     events = [
         json.loads(line)
@@ -118,16 +121,45 @@ def verify_trial(trial_dir: Path) -> dict:
     if start is not None:
         bursts.append((start, len(recomputed_chunks) - gap))
 
-    burst_info = [
-        {
-            "start_chunk": recomputed_chunks[s]["chunk_idx"],
-            "end_chunk": recomputed_chunks[e - 1]["chunk_idx"],
-            "start_s": recomputed_chunks[s]["t_s"],
-            "first_rms": recomputed_chunks[s]["rms_wav"],
-            "n_chunks": e - s,
-        }
-        for s, e in bursts
-    ]
+    ann_bursts = rec_ann["bursts"]
+    if len(bursts) != len(ann_bursts):
+        raise AssertionError(
+            f"{trial_dir}: detected {len(bursts)} bursts, annotations list {len(ann_bursts)}"
+        )
+
+    burst_info = []
+    for (s, e), ann in zip(bursts, ann_bursts):
+        sc = recomputed_chunks[s]["chunk_idx"]
+        ec = recomputed_chunks[e - 1]["chunk_idx"]
+        if (sc, ec) != (ann["start_chunk"], ann["end_chunk"]):
+            raise AssertionError(
+                f"{trial_dir}: burst ({sc}, {ec}) != annotated ({ann['start_chunk']}, {ann['end_chunk']})"
+            )
+        burst_info.append(
+            {
+                "turn_id": ann["turn_id"],
+                "role": ann["role"],
+                "spoken_text": ann["spoken_text"],
+                "start_chunk": sc,
+                "end_chunk": ec,
+                "wav_start_s": round(sc * 0.08, 2),
+                "wav_end_s": round((ec + 1) * 0.08, 2),
+                "start_s": recomputed_chunks[s]["t_s"],
+                "end_s": recomputed_chunks[e - 1]["t_s"],
+                "first_rms": recomputed_chunks[s]["rms_wav"],
+                "max_rms": max(c["rms_wav"] for c in recomputed_chunks[s:e]),
+                "n_chunks": e - s,
+            }
+        )
+
+    # Verify any annotated missing audible turns against WAV-recomputed RMS
+    for missing in rec_ann.get("missing_audible_turns", []):
+        lo, hi = missing["chunks_checked"]
+        window_max = max(c["rms_wav"] for c in recomputed_chunks if lo <= c["chunk_idx"] <= hi)
+        if window_max >= RMS_THRESHOLD:
+            raise AssertionError(
+                f"{trial_dir}: annotated missing turn {missing['turn_id']} has RMS {window_max:.5f} >= {RMS_THRESHOLD}"
+            )
 
     full_transcript = "".join(
         e["delta"] for e in events if e["type"] == "response.output_audio_transcript.delta"
@@ -141,7 +173,15 @@ def verify_trial(trial_dir: Path) -> dict:
         "full_transcript": full_transcript,
         "text_turns": [t for t in text_turns if t["transcript"]],
         "bursts": burst_info,
+        "missing_audible_turns": rec_ann.get("missing_audible_turns", []),
     }
+
+
+def _turn_start_burst(trial_info: dict, turn_id: str) -> dict | None:
+    matches = [b for b in trial_info["bursts"] if b["turn_id"] == turn_id and b["role"] == "turn_start"]
+    if len(matches) > 1:
+        raise AssertionError(f"Multiple turn_start bursts for {turn_id}")
+    return matches[0] if matches else None
 
 
 def summarize_stage1(obs_path: Path) -> dict:
@@ -181,12 +221,13 @@ def summarize_stage1(obs_path: Path) -> dict:
 
 
 def main() -> None:
+    annotations = json.loads(ANNOTATIONS_PATH.read_text(encoding="utf-8"))["recordings"]
     runs = {}
     for label in ("baseline_main_74020ac", "pr_12835_37a78af"):
         run_dir = ROOT / label
         s1 = summarize_stage1(run_dir / "observer.jsonl")
         trials = {
-            name: verify_trial(run_dir / name)
+            name: verify_trial(run_dir / name, annotations[f"{label}/{name}"])
             for name in ("single_q_trial1", "single_q_trial2", "turn_taking_190")
         }
         runs[label] = {"stage1": s1, "trials": trials}
@@ -194,7 +235,9 @@ def main() -> None:
         print(f"=== {label} ===")
         print("Stage 1 sessions (warmup + 3 client trials):")
         for sess in s1["sessions"]:
-            elapsed_str = f"{sess['first_live_elapsed_s']}s" if sess["first_live_elapsed_s"] is not None else "N/A (warmup)"
+            elapsed_str = (
+                f"{sess['first_live_elapsed_s']}s" if sess["first_live_elapsed_s"] is not None else "N/A (warmup)"
+            )
             print(
                 f"  {sess['session_id']}: first_sched={sess['first_sched_prompt_tokens']}/{sess['first_sched_tokens']}, "
                 f"prefill_steps={sess['prefill_steps']}, first_span={sess['first_span']}, "
@@ -206,45 +249,57 @@ def main() -> None:
                 f"  [{name}] sid={info['session_id']} wav={info['wav_format']} "
                 f"chunks={info['num_chunks']} max_rms_diff={info['max_rms_diff_wav_vs_event']:.2e}"
             )
-            print(f"    transcript: {info['full_transcript']!r}")
+            print(f"    text_transcript: {info['full_transcript']!r}")
             for i, tt in enumerate(info["text_turns"]):
                 print(f"    text_turn[{i}]: t={tt['first_text_s']:.3f}s {tt['transcript']!r}")
-            for i, b in enumerate(info["bursts"]):
+            for missing in info["missing_audible_turns"]:
                 print(
-                    f"    audio_burst[{i}]: chunk={b['start_chunk']}..{b['end_chunk']} "
-                    f"t={b['start_s']:.3f}s first_rms={b['first_rms']:.5f} (n={b['n_chunks']})"
+                    f"    [FLAG] missing audible {missing['turn_id']}: "
+                    f"chunks {missing['chunks_checked'][0]}..{missing['chunks_checked'][1]} "
+                    f"max_rms={missing['max_chunk_rms']:.5f} (< {RMS_THRESHOLD})"
+                )
+            for b in info["bursts"]:
+                print(
+                    f"    audio[{b['turn_id']}/{b['role']}]: chunks {b['start_chunk']}..{b['end_chunk']} "
+                    f"(wav {b['wav_start_s']:.2f}..{b['wav_end_s']:.2f}s, recv {b['start_s']:.3f}..{b['end_s']:.3f}s, "
+                    f"first_rms={b['first_rms']:.5f}) -> {b['spoken_text']!r}"
                 )
         print()
 
-    # Cross-check exact transcript identity & headline timings
     base = runs["baseline_main_74020ac"]["trials"]
     head = runs["pr_12835_37a78af"]["trials"]
     for name in ("single_q_trial1", "single_q_trial2", "turn_taking_190"):
         assert base[name]["full_transcript"] == head[name]["full_transcript"], f"Transcript mismatch in {name}"
-    print("Transcript parity check: ALL 3 PAIRED SESSIONS WORD-FOR-WORD IDENTICAL.")
+    print("Text-event transcript parity check: ALL 3 PAIRED SESSIONS WORD-FOR-WORD IDENTICAL.")
+    print("Audible-turn note: pr_12835_37a78af/turn_taking_190 has no audible Turn 1 greeting (max RMS 0.00073);")
+    print("  the turn_taking_190 latency comparison below is therefore scoped specifically to the Turn 2 recipe_reply.")
     print()
-    print("Reproduced headline latency comparisons (from WAV-recomputed RMS >= 0.005):")
-    for trial, q_end_s, b_idx, h_idx, text_turn_idx in (
-        ("single_q_trial1", 3.92, 1, 1, 1),
-        ("single_q_trial2", 3.92, 1, 1, 1),
-        ("turn_taking_190", 7.84, 2, 0, 1),
+    print("Reproduced spoken-turn-aligned latency comparisons (WAV-recomputed RMS >= 0.005):")
+    for trial, q_end_s, text_turn_idx in (
+        ("single_q_trial1", 3.92, 1),
+        ("single_q_trial2", 3.92, 1),
+        ("turn_taking_190", 7.84, 1),
     ):
-        bb = base[trial]["bursts"][b_idx]
-        hb = head[trial]["bursts"][h_idx]
+        bb = _turn_start_burst(base[trial], "recipe_reply")
+        hb = _turn_start_burst(head[trial], "recipe_reply")
+        assert bb is not None and hb is not None
         bt = base[trial]["text_turns"][text_turn_idx]["first_text_s"]
         ht = head[trial]["text_turns"][text_turn_idx]["first_text_s"]
         print(
-            f"  {trial}: q_end->audio baseline={bb['start_s'] - q_end_s:.3f}s (chunk {bb['start_chunk']}, rms={bb['first_rms']:.4f}) "
+            f"  {trial} [recipe_reply]: q_end->audio baseline={bb['start_s'] - q_end_s:.3f}s "
+            f"(chunk {bb['start_chunk']}, rms={bb['first_rms']:.4f}) "
             f"vs PR={hb['start_s'] - q_end_s:.3f}s (chunk {hb['start_chunk']}, rms={hb['first_rms']:.4f}) "
             f"| text->audio baseline={bb['start_s'] - bt:.3f}s vs PR={hb['start_s'] - ht:.3f}s"
         )
     for trial in ("single_q_trial1", "single_q_trial2"):
-        bb = base[trial]["bursts"][0]
-        hb = head[trial]["bursts"][0]
+        bb = _turn_start_burst(base[trial], "greeting")
+        hb = _turn_start_burst(head[trial], "greeting")
+        assert bb is not None and hb is not None
         bt = base[trial]["text_turns"][0]["first_text_s"]
         ht = head[trial]["text_turns"][0]["first_text_s"]
         print(
-            f"  {trial} (initial greeting): text->audio baseline={bb['start_s'] - bt:.3f}s vs PR={hb['start_s'] - ht:.3f}s"
+            f"  {trial} [greeting]: text->audio baseline={bb['start_s'] - bt:.3f}s "
+            f"(chunk {bb['start_chunk']}) vs PR={hb['start_s'] - ht:.3f}s (chunk {hb['start_chunk']})"
         )
 
 
